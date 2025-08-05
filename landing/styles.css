@@ -1,0 +1,103 @@
+* {
+  box-sizing: border-box;
+}
+.navbar {
+  display: flex;
+  justify-content: center;
+  background-color: #feedca;
+  padding: 0; /* Removed vertical padding */
+  margin: 0;  /* Ensure no margin adds space */
+}
+
+.nav-container {
+  display: flex;
+  justify-content: space-evenly; /* Evenly fill space */
+  max-width: 1200px;
+  width: 100%;
+  padding: 0 30px; /* Keep aligned with .grid */
+  gap: 0; /* Remove spacing between links */
+}
+
+.nav-container a {
+  color: maroon;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 16px;
+  padding: 10px 0; /* Padding inside link vertically only */
+  flex: 1; /* Each link takes equal space */
+  text-align: center; /* Center the link text */
+  transition: color 0.3s;
+}
+
+.nav-container a:hover {
+  color: darkred;
+  text-decoration: underline;
+}
+
+
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background-color: #feedca;
+  height: 100vh;
+  overflow: hidden; /* Prevent scroll */
+  display: flex;
+  flex-direction: column;
+}
+
+header {
+  text-align: center;
+  padding: 10px; /* As you gave */
+  flex-shrink: 0;
+}
+
+header h1 {
+  color: maroon;
+  font-size: 48px;
+  margin: 0;
+}
+
+.stylish-w {
+  font-family: 'Georgia', serif;
+  font-size: 60px;
+  color: darkred;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 30px; /* Keep as is */
+  flex-grow: 1;
+  overflow: hidden;
+}
+
+.box {
+  background: white;
+  padding: 15px; /* Keep as is */
+  text-align: center;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.2s;
+  overflow: hidden;
+}
+
+.box:hover {
+  transform: scale(1.05);
+}
+
+.box img {
+  width: 100%;
+  height: 200px; /* Keep as is */
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.box span {
+  display: block;
+  margin-top: 12px;
+  font-weight: bold;
+  font-size: 18px;
+}
